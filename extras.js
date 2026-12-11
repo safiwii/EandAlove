@@ -209,7 +209,7 @@ function frame(now){
 /* надпись проявляется золотым блеском с бегущей искоркой */
 function revealText(id){
   const el=$('final-handwriting');el.textContent='';
-  const rows=[['For U.',2200],['Name.',1100]].map((r,n)=>{
+  const rows=[['For my love.',2200],['Yoqitoy',1100]].map((r,n)=>{
     const row=document.createElement('div');row.className='fin-row';
     row.innerHTML='<div class="fin-line"><span class="fin-txt shine"></span></div><i class="fin-spark"></i>';
     const t=row.querySelector('.fin-txt');t.textContent=r[0];t.style.animationDelay=(3+n*1.1)+'s';
@@ -241,7 +241,7 @@ function blow(){
   for(let i=0;i<30;i++)fx.push({x:ox+rnd(-3,3),y:oy-rnd(0,10),vx:rnd(-7,7),vy:-rnd(26,58),life:rnd(1.8,2.8),age:-rnd(0,.8),ph:rnd(0,6.28)});
   for(let i=0;i<30;i++){const a=rnd(0,6.28),v=rnd(70,200);fx.push({star:1,s:rnd(.7,1.4),x:ox,y:oy,vx:Math.cos(a)*v,vy:Math.sin(a)*v-40,life:rnd(1,1.9),age:-rnd(0,.15),ph:rnd(0,6.28)})}
   burstHearts();spawnPetals(40);
-  const w=$('wish');w.textContent='Пусть всё сбудется ❤';w.classList.add('show');
+  const w=$('wish');w.textContent='Я тебя люблю ❤';w.classList.add('show');
 }
 
 safe(()=>{
