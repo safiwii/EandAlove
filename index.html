@@ -240,7 +240,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circ
 
     <div class="slide">
       <div class="vinyl-box">
-        <div class="turntable"><div class="ring"></div><div class="vinyl-disc" id="vinyl-disc"><img class="vinyl-cover" src="https://i.postimg.cc/qRjs8s9n/d42d6bcc63623e9a3d9c8801138b88bf.jpg" alt="Обложка"><div class="vinyl-hole"></div></div><div class="arm"></div></div>
+        <div class="turntable"><div class="ring"></div><div class="vinyl-disc" id="vinyl-disc"><img class="vinyl-cover" src="https://i.postimg.cc/NMyXNdgf/IMG-c5a2f7c5-4402-4363-bc87-2ad110ae6faa.jpg" alt="Обложка"><div class="vinyl-hole"></div></div><div class="arm"></div></div>
         <div class="song-title">Франклин</div>
         <div class="song-artist">Jambul</div><div class="song-note">Нажми ▶ и просто послушай ❤</div><div class="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <audio id="spotify-audio" preload="auto"><source src="https://raw.githubusercontent.com/safiwii/EandAlove/main/Jambul - Франклин.mp3" type="audio/mpeg"></audio>
@@ -525,11 +525,11 @@ function pauseAllMedia(){
 const WISH='Загадай желание и задуй свечу ✦';
 function blowCandle(){
   const f=$('flame');if(f.classList.contains('out'))return;
-  f.classList.add('out');vib([30,40,80]);burstHearts();spawnPetals(40);$('wish').textContent='Пусть всё сбудется ❤';
+  f.classList.add('out');vib([30,40,80]);burstHearts();spawnPetals(40);$('wish').textContent='Я тебя люблю ❤';
 }
 function startFinal(){
   if(finalTyped)return;finalTyped=true;$('flame').classList.remove('out');$('wish').textContent=WISH;$('wish').classList.remove('show');
-  const text='Событие.\nName',el=$('final-handwriting');
+  const text='E&A.\nName',el=$('final-handwriting');
   el.textContent='';let i=0;spawnPetals(30);
   finalTimer=setInterval(()=>{
     el.textContent+=text[i++];vib(12);
