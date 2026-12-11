@@ -178,7 +178,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circ
 <audio id="bg-music" loop preload="auto"><source src="https://raw.githubusercontent.com/safiwii/Audio/main/2_5465571631936086245.mp3" type="audio/mpeg"></audio>
 
 <div id="lock-screen" class="screen active">
-  <div class="orn">✦ ❤ ✦</div><div class="lock-title">Событие</div>
+  <div class="orn">✦ ❤ ✦</div><div class="lock-title">E&A</div>
   <div class="lock-subtitle" id="lock-sub">Введи код ★</div>
   <div class="pin-dots" id="pin-dots"><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
   <div class="keypad">
@@ -212,17 +212,15 @@ html,body{width:100%;height:100%;overflow:hidden;background:radial-gradient(circ
         <div class="corner-cluster cluster-tr"><span class="twinkle-star">✦</span><span class="twinkle-star">✧</span><span class="twinkle-star">⋆</span></div>
         <div class="corner-cluster cluster-bl"><span class="twinkle-star">✦</span><span class="twinkle-star">✧</span><span class="twinkle-star">⋆</span></div>
         <div class="corner-cluster cluster-br"><span class="twinkle-star">✦</span><span class="twinkle-star">✧</span><span class="twinkle-star">⋆</span></div>
-        <div class="notebook-paper"><div class="paper-title">Заглавление ❤</div><div class="notebook-text" id="letter-text">Письмо: 1. Ты умеешь превращать обычный день в маленький праздник.
-2. С тобой можно и молчать, и болтать часами.
-3. Я до сих пор улыбаюсь, вспоминая нашу первую встречу.
-4. Спасибо, что ты рядом и поддерживаешь меня.
-5. Пусть этот год подарит тебе всё, о чём ты мечтаешь.
-6. Люблю тебя ❤</div></div>
+        <div class="notebook-paper"><div class="paper-title">Мени севгимгим ❤</div><div class="notebook-text" id="letter-text">Письмо: Ёкитой  мен учун оддий бир қиз эмас, у жуда ҳам ажойиб, гўзал ва қалби тоза инсон. Унинг табассумида бир олам гўзаллик, кўзларида эса таърифлаб бўлмайдиган жозиба бор.
+Унинг ширин сўзлари, самимийлиги, меҳрибонлиги ва чиройли муомаласи инсонни ўзига мафтун қилади. Унинг ҳар бир кулиши менга қувонч бағишлайди.
+Ёкитойнинг гўзаллиги фақат ташқи кўринишида эмас, балки унинг қалбида, одобида ва меҳрида ҳамдир.
+Мен учун у дунёдаги энг гўзал қизлардан бири. ❤️</div></div>
       </div>
     </div>
 
     <div class="slide">
-      <div class="slide-heading">Сотри то, что ассоциируется с нами.</div>
+      <div class="slide-heading">Между нами расстояние,но мы в сердцах друг друга.</div>
       <div class="polaroid-grid">
         <div class="polaroid-card" style="--rot:-3deg"><div class="scratch-area"><img src="https://i.postimg.cc/qRjs8s9n/d42d6bcc63623e9a3d9c8801138b88bf.jpg" alt="Фото 1"><canvas class="scratch-canvas"></canvas></div></div>
         <div class="polaroid-card" style="--rot:2.5deg"><div class="scratch-area"><img src="https://i.postimg.cc/qRjs8s9n/d42d6bcc63623e9a3d9c8801138b88bf.jpg" alt="Фото 2"><canvas class="scratch-canvas"></canvas></div></div>
@@ -314,7 +312,7 @@ function switchScreen(from,to){
 }
 
 /* ---------- пароль (8888) ---------- */
-const correctPin='8888',SUB='Введи наш секретный код';let enteredPin='';
+const correctPin='1601',SUB='Введи наш секретный код';let enteredPin='';
 function updateDots(){document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('filled',i<enteredPin.length))}
 function pressKey(n){
   if(enteredPin.length>=4)return;
